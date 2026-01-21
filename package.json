@@ -1,0 +1,34 @@
+{
+  "name": "@ccm-engineering/encompass-api-clients",
+  "version": "1.0.0",
+  "description": "Shared API clients for Encompass services",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "clean": "rimraf dist",
+    "prepublishOnly": "npm run clean && npm run build"
+  },
+  "keywords": [
+    "encompass",
+    "api",
+    "test-automation"
+  ],
+  "author": "CCM Engineering",
+  "license": "ISC",
+  "dependencies": {
+    "@ccm-engineering/test-automation-core": "^1.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^25.0.9",
+    "rimraf": "^5.0.0",
+    "typescript": "^5.2.0"
+  },
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/CCM-Engineering/encompass-api-clients.git"
+  }
+}
