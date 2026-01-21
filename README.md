@@ -5,13 +5,13 @@ Shared API clients for Encompass services. These clients extend `BaseAPI` from `
 ## Installation
 
 ```bash
-npm install --save-dev @ccm-engineering/encompass-api-clients
+npm install --save-dev @ccm-engineering/encompass-api-test-clients
 ```
 
 ## Usage
 
 ```typescript
-import { EncompassAPI } from '@ccm-engineering/encompass-api-clients';
+import { EncompassAPI } from '@ccm-engineering/encompass-api-test-clients';
 
 const api = new EncompassAPI();
 await api.initializeWithAuth();

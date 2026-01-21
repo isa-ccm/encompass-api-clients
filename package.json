@@ -1,5 +1,5 @@
 {
-  "name": "@ccm-engineering/encompass-api-clients",
+  "name": "@ccm-engineering/encompass-api-test-clients",
   "version": "1.0.0",
   "description": "Shared API clients for Encompass services",
   "main": "dist/index.js",
